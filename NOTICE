@@ -1,0 +1,8 @@
+Table Asset Coverage API Service
+Copyright (c) 2026 Table Asset Coverage Team
+
+This project uses the following open source packages:
+
+- Go (https://golang.org/) - BSD 3-Clause License
+- Gin Web Framework (https://github.com/gin-gonic/gin) - MIT License
+- SQLite3 Driver (https://github.com/mattn/go-sqlite3) - MIT License
